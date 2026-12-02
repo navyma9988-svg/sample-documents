@@ -1,0 +1,43 @@
+# Secrets - never commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*credentials*.json
+*secret*
+*token*.json
+
+# Node (github/gitignore Node.gitignore essentials)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.npm/
+dist/
+build/
+.next/
+out/
+coverage/
+*.tsbuildinfo
+
+# Python (github/gitignore Python.gitignore essentials)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# OS / editor
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+
+# Logs
+*.log
+logs/
